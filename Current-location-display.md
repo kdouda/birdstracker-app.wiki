@@ -21,3 +21,5 @@ If you move, the dot will move also. Bear in mind that the position is not 100 %
 <p align="center">
 <img src="https://yok.app/guide/s22.png" height="512" style="border: 1px solid #ccc">
 </p>
+
+The next item in the guide is the last, covering manual refreshing of the map.
