@@ -12,4 +12,4 @@ To sign in, tap the Log in button. You will be navigate to the log in screen. Fi
 <img src="https://yok.app/guide/s2.png" height="512" style="border: 1px solid #ccc">
 </p>
 
-If you wish to leave the log in screen, swipe left to enter the welcome screen again. Next up is the overview of the Map screen.
+If you wish to leave the log in screen, swipe left to enter the welcome screen again. Next up is the overview of the [Map display](https://github.com/luxor-git/birdstracker-app/wiki/Map-display).
