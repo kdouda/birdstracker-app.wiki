@@ -20,4 +20,4 @@ The context menu is triggered by tapping the screen for at least 3 seconds conti
 <img src="https://yok.app/guide/s5.png" height="512" style="border: 1px solid #ccc">
 </p>
 
-After you have a look around the map, feel free to continue to the next section user guide explaining the basic filters available.
+After you have a look around the map, feel free to continue to the next section user guide explaining the basic [filters](https://github.com/luxor-git/birdstracker-app/wiki/Filters) available.
