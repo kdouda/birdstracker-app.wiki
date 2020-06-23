@@ -26,4 +26,4 @@ To unload the track, simply long tap the map to open the context menu and press 
 
 You may also load multiple tracks by opening the tracking list and checking the checkboxes next to the trackings. To simplify the task of finding the right tracking, use the provided filter - the current track will not be filtered out even if the tracking does not match the criteria.
 
-After you have mastered the track's controls, we will cover the basics of off-line map area download.
+After you have mastered the track's controls, we will cover the basics of [off-line map area download](https://github.com/luxor-git/birdstracker-app/wiki/Off-line-area-download).
