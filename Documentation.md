@@ -1,5 +1,7 @@
 <p align="center">
+
 ![Anitra logo](https://anitracking.com/wp-content/uploads/2018/05/Anitrabiglogo-8-323x180.png)
+
 </p>
 
 Welcome to the Anitra Wildlife Tracking companion app guide.
