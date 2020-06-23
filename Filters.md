@@ -10,4 +10,4 @@ Select which ever condition (red kite species filter in the example) you want an
 <img src="https://yok.app/guide/s6.png" height="512" style="border: 1px solid #ccc">
 </p>
 
-To disable the species filter, scroll up to the species list and select the empty field. To disable the text filter, empty the text field. After you have mastered the filter, continue to the map layer selection screen available from the control panel. 
+To disable the species filter, scroll up to the species list and select the empty field. To disable the text filter, empty the text field. After you have mastered the filter, continue to the [map layer selection](https://github.com/luxor-git/birdstracker-app/wiki/Map-layer-selection) screen available from the control panel. 
