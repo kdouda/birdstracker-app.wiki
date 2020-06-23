@@ -1,6 +1,6 @@
 <p align="center">
 
-![Anitra logo](https://anitracking.com/wp-content/uploads/2018/05/Anitrabiglogo-8-323x180.png)
+<img width="323" height="180" src="https://anitracking.com/wp-content/uploads/2018/05/Anitrabiglogo-8-323x180.png">
 
 </p>
 
