@@ -11,6 +11,6 @@ The Anitra Companion app provides multitudes of features for fieldwork support, 
 * [Tracking track display](https://github.com/luxor-git/birdstracker-app/wiki/Tracking-track-display), showing last positions and track of the tracking's device,
 * [Off-line area download](https://github.com/luxor-git/birdstracker-app/wiki/Off-line-area-download), to download an off-line map area,
 * [Current location display](https://github.com/luxor-git/birdstracker-app/wiki/Current-location-display), to display your current position in the map,
-* Manual refresh, to get the newest data from Anitra.
+* [Manual refresh](https://github.com/luxor-git/birdstracker-app/wiki/Current-location-display), to get the newest data from Anitra.
 
 Each feature has its own page explaining how to use it and its possible limitations. All features will be explained in due time, but to understand how to use them, [basic overview of the interactions must be explained](https://github.com/luxor-git/birdstracker-app/wiki/Interaction-overview) to establish a common vocabulary.
