@@ -1,6 +1,6 @@
 The Anitra Companion app provides multitudes of features for fieldwork support, namely:
 
-* Singing in, first step to access all of your trackings,
+* Singing in, first step to access all of your trackings,
 * Map display, to show all trackings associated with your account,
 * Filtering, to limit the amount of visible trackings based on various user-selected criteria,
 * Map layer selection, to display tracking data over various map sources (satellite, tourist maps...),
