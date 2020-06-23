@@ -12,4 +12,4 @@ The Anitra Companion app provides multitudes of features for fieldwork support, 
 * Current location display, to display your current position in the map,
 * Manual refresh, to get the newest data from Anitra.
 
-Each feature has its own page explaining how to use it and its possible limitations.
+Each feature has its own page explaining how to use it and its possible limitations. All features will be explained in due time, but to understand how to use them, [basic overview of the interactions must be explained](https://github.com/luxor-git/birdstracker-app/wiki/Interaction-overview) to establish a common vocabulary.
