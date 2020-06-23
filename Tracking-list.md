@@ -15,4 +15,4 @@ Tap the "Tracking list" menu item to open the tracking list.
 
 This will open the tracking list. Each tracking is grouped by species. Next to the tracking is a checkbox. If you check it, the tracking's track will be loaded. If you click on the chevron ( > ), the tracking detail will open.
 
-After you have explored the tracking list, take a look at the map tracking detail.
+After you have explored the tracking list, take a look at the [map tracking detail](https://github.com/luxor-git/birdstracker-app/wiki/Tracking-map-detail).
