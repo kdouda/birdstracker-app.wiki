@@ -35,5 +35,5 @@ Note that there may be some off-set from your selected area, as map tiles do not
 <img src="https://yok.app/guide/s19.png" height="512" style="border: 1px solid #ccc">
 </p>
 
-Next up in the guide is the location display functionality, which allows you to display your position in the map.
+Next up in the guide is the [location display functionality](https://github.com/luxor-git/birdstracker-app/wiki/Current-location-display), which allows you to display your position in the map.
  
