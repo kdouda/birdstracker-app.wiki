@@ -6,4 +6,4 @@ The gallery lets you display individual photos uploaded by you or other users wi
 
 You can drag around the zoomed area as well, by "tap holding" the picture and moving your finger around. You can close the gallery by tapping the x button at the top, or by swiping the picture up or down. 
 
-After you have mastered the gallery controls, it is time to look at the track display functionality.
+After you have mastered the gallery controls, it is time to look at the [track display functionality](https://github.com/luxor-git/birdstracker-app/wiki/Tracking-track-display).
