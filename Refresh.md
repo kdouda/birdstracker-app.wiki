@@ -10,4 +10,4 @@ If you read the guide sequentially, this is the last item on the guide so far. T
 
 If anything is not clear, you can report an issue on GitHub, send an e-mail to kareldouda1@gmail.com or to Anitra's support team.
 
-If you want to go back to the start, click this link.
+If you want to go back to the start, [click this link](https://github.com/luxor-git/birdstracker-app/wiki/Feature-overview).
