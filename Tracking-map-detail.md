@@ -1,0 +1,3 @@
+The tracking map detail displays basic info about the trackign and its last position. Information shown include: the name, species, age, sex, last location and device name. If you tap on the last position icon, a bubble showing the map detail will be shown. For the purpose of safety of the animals we track, no detail is shown here.
+
+If you tap on the bubble, tracking detail will open, which is explained in the next chapter.
