@@ -4,6 +4,7 @@ As a mobile app, the companion app can be interacted with in various ways involv
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Taps are used for item selection, such as in menus. Simply tap your finger on the control to trigger the tap action.  | Long tap is used to display the context menu. To trigger the context menu, hold your finger on the screen for 3 seconds.  | Swiping is used to navigate in the main menu, before you sign in. Swiping involves "dragging" your finger from one of the sides of the screen to the other. | Pinching horizontally involves closing in your fingers horizontally in opposite directions. Horizontal pinch is used for maps. | Vertical pinch involves closing in your fingers vertically. Vertical pinch is used to zoom in maps. |
 
+After you remember the basics of these interactions, continue this guide by [signing into your Anitra account in the app](https://github.com/luxor-git/birdstracker-app/wiki/Signing-in).
 
 ***
 
